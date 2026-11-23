@@ -204,9 +204,9 @@ if (!isset($_allow_bots) && in_array('seen', array_keys($_SESSION)) && !in_array
 	padding-right:8%;
     color:#004014;
     background-color: #AFAFAF;
-    font-family: \'/OFL-licensed-fonts/?v='.mt_rand(0, 1000000).'\', Arial,sans-serif;
+    font-family: \'OFL-licensed-fonts\', Arial,sans-serif;
+    src: url(\'OFL-licensed_fonts.ttf/?r='.random_int(1, 100000).'\' format(\'truetype\');
     
-    }
 
 	</style>
 	
